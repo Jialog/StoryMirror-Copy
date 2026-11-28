@@ -1,0 +1,22 @@
+{
+    "consistency": {
+    "readability_decision": "",
+    "summary": "",
+    "issues": [
+      {
+        "issue_type": "contradiction",
+        "severity": "major",
+        "target_chapter_id": "chapter_3",
+        "target_quote": "Mia had never told him where the tunnel ended, and his map did not mark the exit.",
+        "supporting_evidence": [
+        ],
+        "explanation": "",
+        "suggested_revision": ""
+      }
+    ],
+    "uncertainties": []
+  },
+    "engagement": {
+        "overall_score": 4.4
+  }
+}

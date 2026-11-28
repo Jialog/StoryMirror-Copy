@@ -1,0 +1,17 @@
+{
+    "case_id": "pilot_001_fixed",
+    "previous_chapters": [
+        {
+            "chapter_id": "chapter_1",
+            "text": "Mia spread an old map across the kitchen table. She pointed to a narrow line beneath the market. \"This tunnel ends behind the town library,\" she told Leo. Leo circled the exit on his own copy of the map. They agreed to use the tunnel if the streets became unsafe."
+        },
+        {
+            "chapter_id": "chapter_2",
+            "text": "By evening, guards had blocked the market square. Mia stayed behind to distract them while Leo entered the tunnel. He kept his copy of the map inside his coat. The passage was dark, but he followed it without turning back."
+        }
+    ],
+    "new_chapter": {
+        "chapter_id": "chapter_3",
+        "text": "Leo pushed open the iron door at the end of the tunnel and stepped outside. The town library stood in front of him. Mia had told him where the tunnel ended, and his map marked the exit. He paused beside the steps, wondering where to look for her. Then he noticed her red scarf tied to the gate."
+    }
+}
